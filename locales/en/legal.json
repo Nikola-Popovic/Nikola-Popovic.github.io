@@ -61,7 +61,7 @@
   },
   "privacyPolicy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: November 2, 2026",
+    "lastUpdated": "Last updated: November 30, 2026",
     "intro": "This policy explains what personal information this site collects, why, who receives it and what your rights are. The site is for clinic owners and businesses, not patients. Please don't enter any patient information in our forms.",
     "sections": [
       {
@@ -100,7 +100,8 @@
         "content": "We don't sell your information. We only share it with the providers needed to run the site and follow up on your request:",
         "items": [
           "n8n, on our self-hosted server: receives the form and keeps it in a submissions table.",
-          "LeadConnector (GoHighLevel, United States): contact management and call booking.",
+          "Comptoir, our self-hosted client management software: contact management and call booking.",
+          "Twilio (United States): appointment reminders by text message.",
           "ClickUp (United States): tracking your request.",
           "Slack (United States): internal notice with a summary of your request.",
           "Google (United States): emails related to your request.",

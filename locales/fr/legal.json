@@ -61,7 +61,7 @@
   },
   "privacyPolicy": {
     "title": "Politique de confidentialité",
-    "lastUpdated": "Dernière mise à jour : 2 novembre 2026",
+    "lastUpdated": "Dernière mise à jour : 30 novembre 2026",
     "intro": "Cette politique explique quels renseignements personnels ce site recueille, pourquoi, à qui ils sont communiqués et quels sont vos droits. Le site s'adresse aux propriétaires de clinique et aux entreprises, pas aux patients. N'inscrivez aucune information sur un patient dans nos formulaires.",
     "sections": [
       {
@@ -100,7 +100,8 @@
         "content": "Nous ne vendons pas vos renseignements. Nous les communiquons seulement aux fournisseurs nécessaires au fonctionnement du site et au suivi de votre demande :",
         "items": [
           "n8n, sur notre serveur auto-hébergé : reçoit le formulaire et le conserve dans une table de soumissions.",
-          "LeadConnector (GoHighLevel, États-Unis) : gestion des contacts et réservation des appels.",
+          "Comptoir, notre logiciel de gestion de la clientèle auto-hébergé : gestion des contacts et réservation des appels.",
+          "Twilio (États-Unis) : rappels de rendez-vous par texto.",
           "ClickUp (États-Unis) : suivi de votre demande.",
           "Slack (États-Unis) : avis interne avec le résumé de votre demande.",
           "Google (États-Unis) : courriels liés à votre demande.",

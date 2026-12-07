@@ -106,7 +106,7 @@
       {
         "label": "REVIEW",
         "title": "The Front Desk Review.",
-        "subtitle": "Free, 30 minutes. What you pay for but don't use, where your calls get lost, and 3 fixes for Monday."
+        "subtitle": "Free, 25 minutes. What you pay for but don't use, where your calls get lost, and 3 fixes for Monday."
       },
       {
         "label": "SETUP",
@@ -121,7 +121,7 @@
     ]
   },
   "revenueOpportunities": {
-    "eyebrow": "Free, 30 minutes",
+    "eyebrow": "Free, 25 minutes",
     "title": "Your Front Desk Review",
     "subtitle": "One page, built from your numbers.",
     "items": [
@@ -162,7 +162,7 @@
   },
   "cta": {
     "title": "Start by seeing what it costs you.",
-    "description": "30 minutes, free, no pitch. Your Front Desk Review and 3 fixes for Monday, whether we work together or not."
+    "description": "25 minutes, free, no pitch. Your Front Desk Review and 3 fixes for Monday, whether we work together or not."
   },
   "privacy": {
     "eyebrow": "Your data",

@@ -106,7 +106,7 @@
       {
         "label": "BILAN",
         "title": "Le Bilan de réception.",
-        "subtitle": "Gratuit, 30 minutes. Ce que vous payez sans l'utiliser, où se perdent vos appels et 3 corrections pour lundi."
+        "subtitle": "Gratuit, 25 minutes. Ce que vous payez sans l'utiliser, où se perdent vos appels et 3 corrections pour lundi."
       },
       {
         "label": "PASSE",
@@ -121,7 +121,7 @@
     ]
   },
   "revenueOpportunities": {
-    "eyebrow": "Gratuit, 30 minutes",
+    "eyebrow": "Gratuit, 25 minutes",
     "title": "Votre Bilan de réception",
     "subtitle": "Une page, bâtie à partir de vos chiffres.",
     "items": [
@@ -162,7 +162,7 @@
   },
   "cta": {
     "title": "Commencez par voir ce que ça vous coûte.",
-    "description": "30 minutes, gratuit, sans pitch. Votre Bilan de réception et 3 corrections pour lundi, que vous travailliez avec moi ou non."
+    "description": "25 minutes, gratuit, sans pitch. Votre Bilan de réception et 3 corrections pour lundi, que vous travailliez avec moi ou non."
   },
   "privacy": {
     "eyebrow": "Vos données",

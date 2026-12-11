@@ -1,35 +1,33 @@
 {
   "hero": {
-    "eyebrow": "Pour les propriétaires de clinique",
-    "title": "Votre réception suit enfin.",
-    "subtitle": "Vos données aussi.",
-    "description": "Rappels, annulations, messages: j'allège l'admin et je documente où passe chaque donnée."
+    "eyebrow": "Pour les cliniques privées en santé au Québec",
+    "title": "Moins courir après le téléphone, c'est possible",
+    "subtitle": "Sans robot qui parle à vos patients",
+    "description": "Après un appel manqué, votre lien de réservation peut partir par texto au cellulaire de la personne. On active aussi ce que vous payez déjà."
   },
   "problemSection": {
     "hookTitles": [
-      "Ça vous parle?",
-      "Chez vous aussi?",
-      "Un mardi ordinaire."
+      "Est-ce que ça ressemble à vos journées?"
     ],
     "pains": [
       {
-        "main": "« Le 14 h vient d'annuler. On appelle qui? »",
-        "aside": "Personne n'a le temps de chercher."
+        "main": "Le téléphone sonne pendant un traitement ou pendant qu'on s'occupe de quelqu'un au comptoir.",
+        "aside": "La personne ne laisse pas toujours de message, et quand elle en laisse un, il faut penser à la rappeler."
       },
       {
-        "main": "« Elle a écrit sur Messenger ou par courriel? »",
-        "aside": "Le même message, à deux endroits."
+        "main": "La réception répond au téléphone, fait payer et remplit des réclamations en même temps.",
+        "aside": "Et quand vous travaillez seul, une bonne partie de tout ça attend la fin de votre journée."
       },
       {
-        "main": "« Les rappels? Je vais les faire ce soir. »",
-        "aside": "Entre deux patients, ça n'arrive pas."
+        "main": "Le 14 h vient d'annuler, et il faut trouver qui appeler.",
+        "aside": "Avec un no show, il est souvent trop tard pour essayer."
       },
       {
-        "main": "« J'ai juste collé ça dans ChatGPT. Sans le nom. »",
-        "aside": "Le genou, le travail et le village y sont encore."
+        "main": "Un patient arrête de venir au milieu de son plan de traitement.",
+        "aside": "Son prochain rendez-vous n'a pas été pris, et personne ne l'a vu à temps."
       }
     ],
-    "closing": "Votre réception n'est pas lente. Elle tient tout à bout de bras."
+    "closing": "Vous cherchez peut-être à embaucher. En même temps, c'est possible d'alléger la journée des personnes que vous voulez garder, et la vôtre aussi."
   },
   "servicesSection": {
     "title": "Connecter. Automatiser. Augmenter.",
@@ -69,82 +67,82 @@
     }
   },
   "beforeAfter": {
-    "title": "Un mardi ordinaire",
+    "title": "Ce qui peut changer, selon votre forfait et votre ligne téléphonique",
     "beforeLabel": "Avant",
     "afterLabel": "Après",
     "rows": [
       {
-        "before": "Un appel manqué pendant un traitement",
-        "after": "L'appel est sur la liste et la réception sait qui rappeler"
+        "before": "Un appel manqué reste sans suite jusqu'à ce que quelqu'un ait un moment",
+        "after": "La personne qui appelait d'un cellulaire reçoit votre lien de réservation par texto"
       },
       {
-        "before": "Une annulation à 13 h 30, on cherche qui appeler",
-        "after": "Votre liste d'attente est activée et prête à servir"
+        "before": "Les appels à retourner sont notés un peu partout",
+        "after": "Les appels manqués sont réunis dans une seule liste"
       },
       {
-        "before": "Chaque rendez-vous passe par le téléphone",
-        "after": "Les patients peuvent réserver en ligne"
+        "before": "Le soir, il faut attendre l'ouverture pour prendre rendez-vous",
+        "after": "La réservation en ligne de votre logiciel est activée, pour le soir et la fin de semaine aussi"
       },
       {
-        "before": "Un message vocal improvisé",
-        "after": "Un message clair, en français et en anglais"
+        "before": "Une annulation arrive et on improvise",
+        "after": "Les personnes sur votre liste d'attente sont averties par texto, automatiquement"
       },
       {
-        "before": "Personne ne sait qui a accès à quoi",
-        "after": "Vous savez où circulent vos renseignements"
+        "before": "Un message vocal enregistré vite, il y a longtemps",
+        "after": "Un menu téléphonique et un message clairs, en français et en anglais"
       }
     ]
   },
   "urgency": {
-    "header": "Deux fuites. {{highlight}}",
-    "highlight": "Des appels qui se perdent. Des données qu'on ne voit plus."
+    "header": "Que votre agenda soit plein ou qu'il ait des trous, {{highlight}}",
+    "highlight": "ce qu'il y a autour peut être moins lourd."
   },
   "howItWorks": {
-    "header": "Trois étapes. {{highlight}}",
-    "highlight": "On commence par ce que vous payez déjà.",
+    "header": "Trois étapes, une à la fois. {{highlight}}",
+    "highlight": "Vous pouvez arrêter après chacune.",
     "steps": [
       {
-        "label": "BILAN",
-        "title": "Le Bilan de réception.",
-        "subtitle": "Gratuit, 25 minutes. Ce que vous payez sans l'utiliser, où se perdent vos appels et 3 corrections pour lundi."
+        "label": "Gratuit",
+        "title": "Bilan de réception",
+        "subtitle": "25 minutes en vidéo, à partir des chiffres de votre clinique, pour voir par où commencer."
       },
       {
-        "label": "PASSE",
-        "title": "La Passe de réception.",
-        "subtitle": "Une fois, à prix fixe. J'active ce que vous avez déjà et j'écris votre menu téléphonique et votre message vocal."
+        "label": "Une fois, à prix fixe",
+        "title": "Passe de réception",
+        "subtitle": "On active ensemble, dans votre compte, ce que votre forfait inclut déjà: réservation en ligne, liste d'attente et rappels de rendez-vous. Si votre logiciel n'avertit pas la liste d'attente tout seul, je peux automatiser le texto. J'écris aussi votre menu téléphonique et votre message vocal, en français et en anglais."
       },
       {
-        "label": "PILOTE",
-        "title": "Aucun appel oublié.",
-        "subtitle": "90 jours, annulable en tout temps. Un texto pour l'appelant, une seule liste de rappel pour votre équipe."
+        "label": "Pilote de 90 jours",
+        "title": "Suivi des appels manqués",
+        "subtitle": "Un texto avec votre lien de réservation après un appel manqué d'un cellulaire, une seule liste d'appels à retourner, un rapport chaque mois et moi comme personne-ressource. Il faut que votre ligne ou votre téléphonie IP puisse renvoyer les appels. Vous pouvez annuler en tout temps."
       }
     ]
   },
   "revenueOpportunities": {
-    "eyebrow": "Gratuit, 25 minutes",
+    "eyebrow": "Gratuit, 25 minutes en vidéo",
     "title": "Votre Bilan de réception",
-    "subtitle": "Une page, bâtie à partir de vos chiffres.",
+    "subtitle": "Une page faite avec les chiffres de votre clinique, pas avec des moyennes trouvées ailleurs.",
     "items": [
       {
+        "title": "Où ça accroche",
+        "description": "On regarde le nombre d'appels manqués, d'annulations et de patients sans prochain rendez-vous, à partir de vos registres ou d'un compte fait à la réception."
+      },
+      {
         "title": "Ce que vous payez déjà",
-        "description": "Les fonctions de votre logiciel qui dorment."
+        "description": "On vérifie ce que votre forfait inclut et ce qui est activé. Si tout l'est déjà, vous allez le savoir."
       },
       {
-        "title": "Où se perdent vos appels",
-        "description": "Vos journaux d'appels ou une semaine de compte à la réception."
-      },
-      {
-        "title": "Où circulent vos renseignements",
-        "description": "Quels outils les reçoivent et qui y a accès."
+        "title": "3 corrections pour lundi",
+        "description": "Des changements concrets que vous pouvez faire sans rien acheter."
       }
     ],
-    "process": "Vous repartez avec 3 corrections à faire lundi, même si vous n'achetez rien.",
-    "eligibility": "Pour les cliniques privées du Québec. Un court formulaire confirme que c'est pertinent pour vous.",
-    "fineprint": "Le Bilan est à vous. Aucune information sur vos patients n'est nécessaire."
+    "process": "Vous choisissez un moment, on regarde vos chiffres ensemble et vous gardez la page. Si votre téléphone conserve un journal d'appels, ayez-le sous la main.",
+    "eligibility": "Pour les cliniques privées du Québec, en solo ou jusqu'à une vingtaine de personnes: physio et réadaptation, dentaire, vétérinaire, ostéo, chiro, massothérapie, psychologie et esthétique.",
+    "fineprint": "Aucune information sur vos patients n'est nécessaire."
   },
   "whyWorkWithMe": {
-    "title": "Un développeur d'ici. Pas une agence.",
-    "description": "Développeur et architecte de systèmes, bilingue. Je travaille avec ce que votre clinique utilise déjà, et vous parlez toujours à la même personne.",
+    "title": "Une personne, pas une plateforme",
+    "description": "Je m'appelle Nikola Popovic. Je suis développeur et architecte de systèmes, bilingue, au Québec, et je travaille à mon compte. J'automatise des entreprises depuis plus de 5 ans et j'en ai aidé plus de 20. Mon offre pour les cliniques est nouvelle, et c'est à moi que vous parlez du début à la fin.",
     "stats": {
       "years": {
         "value": "5+",
@@ -155,64 +153,64 @@
         "label": "Entreprises accompagnées"
       },
       "timeSaved": {
-        "value": "0",
-        "label": "Accès à votre logiciel de gestion"
+        "value": "1",
+        "label": "Personne à qui vous parlez"
       }
     }
   },
   "cta": {
-    "title": "Commencez par voir ce que ça vous coûte.",
-    "description": "25 minutes, gratuit, sans pitch. Votre Bilan de réception et 3 corrections pour lundi, que vous travailliez avec moi ou non."
+    "title": "Et si le téléphone dérangeait moins vos journées?",
+    "description": "En 25 minutes en vidéo, on part de vos chiffres. Vous recevez une page et 3 corrections à faire lundi, que vous achetiez quelque chose ou non."
   },
   "privacy": {
-    "eyebrow": "Vos données",
-    "title": "Je ne vous dirai pas que vous êtes conforme.",
-    "subtitle": "Je vous montre où vont vos données et je vous remets les faits pour votre EFVP.",
+    "eyebrow": "Vos patients et vos outils",
+    "title": "Votre clinique garde le contrôle",
+    "subtitle": "Avant de dire oui, vous pouvez savoir exactement à quoi je touche.",
     "doTitle": "Ce que je fais",
     "do": [
-      "Le texto ne contient aucune information de santé.",
-      "Une personne de votre équipe rappelle, toujours.",
-      "Je travaille sans accès à votre logiciel de gestion.",
-      "Les comptes sont au nom de votre clinique, avec un plan de sortie écrit."
+      "J'active les fonctions avec vous, dans votre compte.",
+      "Je mets les comptes au nom de votre clinique, avec un plan de sortie écrit.",
+      "J'utilise un texto toujours pareil, sans aucune information de santé.",
+      "Je vérifie ce que votre logiciel et votre ligne permettent avant de vous proposer quelque chose."
     ],
     "dontTitle": "Ce que je ne fais pas",
     "dont": [
-      "Je ne suis pas avocat et je ne donne pas d'avis de conformité.",
-      "Je ne remplace pas votre réception par un robot.",
-      "Je ne touche pas à vos dossiers cliniques.",
-      "Je ne promets pas de chiffres que vos journaux ne montrent pas."
+      "Je ne mets pas de réceptionniste IA au bout du fil.",
+      "Je ne vous fais pas changer de logiciel.",
+      "Je ne touche pas aux dossiers cliniques.",
+      "Je ne donne pas d'avis juridique ni de conformité, y compris sur la Loi 25."
     ]
   },
   "faq": {
-    "title": "Questions fréquentes",
+    "title": "Les questions que vous vous posez sûrement",
     "items": [
       {
-        "question": "Est-ce un robot qui répond au téléphone?",
-        "answer": "Non. Votre équipe répond et rappelle. Le système s'occupe seulement des appels qui tombent entre deux."
+        "question": "Chez nous, tout est déjà activé. Qu'est-ce qui reste?",
+        "answer": "Il peut rester l'automatisation de votre liste d'attente, le menu téléphonique, le message vocal et le suivi des appels manqués. Si rien de ça ne vous est utile, vous n'avez rien à acheter, et vous gardez quand même les corrections du Bilan."
       },
       {
-        "question": "Je suis déjà sur Jane ou GOrendezvous.",
-        "answer": "Parfait, on commence là. Je regarde ce que votre forfait inclut et ce qui reste désactivé. Je ne remplace pas votre logiciel."
+        "question": "J'utilise Jane, GOrendezvous ou un autre logiciel. Est-ce que ça convient?",
+        "answer": "Vous gardez votre logiciel. Jane et GOrendezvous offrent déjà la réservation en ligne, la liste d'attente et les rappels de rendez-vous, et on vérifie ce que votre forfait inclut. Avec un autre logiciel, par exemple en dentaire ou en vétérinaire, je vérifie d'abord ce qu'il permet."
       },
       {
-        "question": "J'utilise un autre logiciel.",
-        "answer": "Le Bilan fonctionne quand même. Pour la suite, je vérifie d'abord ce que votre logiciel permet et je vous le dis franchement."
+        "question": "Est-ce qu'un robot va parler à mes patients?",
+        "answer": "Non. C'est vous ou votre équipe qui répondez et qui retournez les appels. Avec le suivi des appels manqués, la personne reçoit seulement un texto, toujours le même."
       },
       {
-        "question": "Est-ce que ça marche avec notre téléphone?",
-        "answer": "Ça dépend de votre fournisseur et de votre système. Je le vérifie avant de vous proposer le pilote."
+        "question": "Est-ce que ça marche avec mon téléphone?",
+        "answer": "Pour le suivi des appels manqués, votre ligne ou votre téléphonie IP doit pouvoir renvoyer les appels, et il vous faut un lien de réservation en ligne. Le texto va aux personnes qui appellent d'un cellulaire, et le pilote ne touche pas à votre boîte vocale."
       },
       {
-        "question": "Mon équipe va-t-elle résister?",
-        "answer": "La réception participe dès le Bilan. Rien ne change dans son travail sans qu'on l'ait regardé avec elle."
+        "question": "Et les urgences?",
+        "answer": "Le texto ne remplace pas une consigne d'urgence. Quand j'écris votre message vocal pendant la Passe, on y indique clairement quoi faire et où aller en cas d'urgence, selon vos consignes."
       },
       {
-        "question": "Et si je veux arrêter?",
-        "answer": "Le pilote s'annule en tout temps. Les comptes sont à votre nom et le plan de sortie est écrit."
+        "question": "Mon agenda est déjà plein. Est-ce utile pour moi?",
+        "answer": "Ça peut l'être, parce que le but est de ménager votre temps et celui de votre équipe. Un patient qui réserve en ligne n'a pas besoin qu'on le rappelle pour trouver une place. Je ne vous promets aucun chiffre que les registres de votre clinique ne montrent pas."
       },
       {
-        "question": "Êtes-vous avocat?",
-        "answer": "Non. Je documente les faits. Votre responsable de la protection des renseignements personnels ou votre conseiller juridique décide."
+        "question": "Combien ça coûte, et puis-je arrêter?",
+        "answer": "Le Bilan est gratuit. La Passe se paie une seule fois, à prix fixe. Le prix n'est pas affiché ici, et vous pouvez me le demander dès le Bilan. Le pilote s'annule en tout temps, les comptes sont au nom de votre clinique et le plan de sortie est écrit."
       }
     ]
   }

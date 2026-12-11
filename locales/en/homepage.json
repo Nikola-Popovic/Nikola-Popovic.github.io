@@ -1,35 +1,33 @@
 {
   "hero": {
-    "eyebrow": "For clinic owners",
-    "title": "Your front desk finally keeps up.",
-    "subtitle": "So does your data.",
-    "description": "Recalls, cancellations, messages: I lighten the admin and document where every piece of data goes."
+    "eyebrow": "For private health clinics in Quebec",
+    "title": "Less chasing the phone is possible",
+    "subtitle": "No robot talking to your patients",
+    "description": "After a missed call, your booking link can go by text to the person's mobile. We also turn on what you already pay for."
   },
   "problemSection": {
     "hookTitles": [
-      "Sound familiar?",
-      "You too?",
-      "An ordinary Tuesday."
+      "Does this look like your days?"
     ],
     "pains": [
       {
-        "main": "\"The 2 o'clock just cancelled. Who do we call?\"",
-        "aside": "Nobody has time to look."
+        "main": "The phone rings during a treatment, or while you're helping someone at the counter.",
+        "aside": "People don't always leave a message, and when they do, someone has to remember to call back."
       },
       {
-        "main": "\"Did she write on Messenger or by email?\"",
-        "aside": "One message, two places."
+        "main": "The front desk is answering the phone, taking payment and filling out claims at the same time.",
+        "aside": "And when you work alone, much of it waits until your day is over."
       },
       {
-        "main": "\"Recalls? I'll do them tonight.\"",
-        "aside": "It won't happen between patients."
+        "main": "The 2 o'clock just cancelled, and someone has to find who to call.",
+        "aside": "With a no show, it's often too late to try."
       },
       {
-        "main": "\"I just pasted it into ChatGPT. Without the name.\"",
-        "aside": "The knee, the job and the town are still there."
+        "main": "A patient stops coming halfway through their treatment plan.",
+        "aside": "Their next appointment wasn't booked, and nobody caught it in time."
       }
     ],
-    "closing": "Your front desk isn't slow. It's holding everything up."
+    "closing": "You may be looking to hire. In the meantime, it's possible to lighten the day for the people you want to keep, and yours too."
   },
   "servicesSection": {
     "title": "Connect. Automate. Augment.",
@@ -69,82 +67,82 @@
     }
   },
   "beforeAfter": {
-    "title": "An ordinary Tuesday",
+    "title": "What can change, depending on your plan and phone line",
     "beforeLabel": "Before",
     "afterLabel": "After",
     "rows": [
       {
-        "before": "A call missed during a treatment",
-        "after": "It's on the list, and the desk knows who to call back"
+        "before": "A missed call goes nowhere until someone has a moment",
+        "after": "The person calling from a mobile gets your booking link by text"
       },
       {
-        "before": "A 1:30 cancellation, and a scramble to fill it",
-        "after": "Your waitlist is on and ready to use"
+        "before": "Calls to return are noted here and there",
+        "after": "Missed calls are gathered in one list"
       },
       {
-        "before": "Every appointment goes through the phone",
-        "after": "Patients can book online"
+        "before": "In the evening, booking has to wait until you open",
+        "after": "Your software's online booking is turned on, evenings and weekends too"
       },
       {
-        "before": "An improvised voicemail greeting",
-        "after": "A clear message, in French and English"
+        "before": "A cancellation comes in and you improvise",
+        "after": "The people on your waitlist are notified by text, automatically"
       },
       {
-        "before": "Nobody knows who has access to what",
-        "after": "You know where your information travels"
+        "before": "A voicemail greeting recorded in a hurry, long ago",
+        "after": "A clear phone menu and message, in French and English"
       }
     ]
   },
   "urgency": {
-    "header": "Two leaks. {{highlight}}",
-    "highlight": "Calls that get lost. Data you can't see anymore."
+    "header": "Whether your schedule is full or has gaps, {{highlight}}",
+    "highlight": "the work around it can be lighter."
   },
   "howItWorks": {
-    "header": "Three steps. {{highlight}}",
-    "highlight": "We start with what you already pay for.",
+    "header": "Three steps, one at a time. {{highlight}}",
+    "highlight": "You can stop after any of them.",
     "steps": [
       {
-        "label": "REVIEW",
-        "title": "The Front Desk Review.",
-        "subtitle": "Free, 25 minutes. What you pay for but don't use, where your calls get lost, and 3 fixes for Monday."
+        "label": "Free",
+        "title": "Front Desk Review",
+        "subtitle": "25 minutes on video, using your clinic's numbers, to see where to start."
       },
       {
-        "label": "SETUP",
-        "title": "The Front Desk Setup.",
-        "subtitle": "One time, fixed price. I turn on what you already have and write your phone menu and voicemail message."
+        "label": "One time, fixed price",
+        "title": "Front Desk Setup",
+        "subtitle": "Together, in your account, we turn on what your plan already includes: online booking, waitlist and appointment reminders. If your software doesn't notify the waitlist on its own, I can automate the text. I also write your phone menu and voicemail message, in French and English."
       },
       {
-        "label": "PILOT",
-        "title": "No Call Forgotten.",
-        "subtitle": "90 days, cancel anytime. A text for the caller, one callback list for your team."
+        "label": "90-day pilot",
+        "title": "Missed call follow-up",
+        "subtitle": "A text with your booking link after a missed call from a mobile, one list of calls to return, a monthly report and me as your contact. Your line or VoIP system needs to be able to forward calls. You can cancel anytime."
       }
     ]
   },
   "revenueOpportunities": {
-    "eyebrow": "Free, 25 minutes",
+    "eyebrow": "Free, 25 minutes on video",
     "title": "Your Front Desk Review",
-    "subtitle": "One page, built from your numbers.",
+    "subtitle": "One page built from your clinic's numbers, not averages found elsewhere.",
     "items": [
       {
+        "title": "Where it snags",
+        "description": "We look at how many missed calls, cancellations and patients with no next appointment you have, from your records or a tally kept at the desk."
+      },
+      {
         "title": "What you already pay for",
-        "description": "The software features sitting unused."
+        "description": "We check what your plan includes and what's turned on. If it all is, you'll know."
       },
       {
-        "title": "Where your calls get lost",
-        "description": "Your call logs, or a one-week tally at the desk."
-      },
-      {
-        "title": "Where your information travels",
-        "description": "Which tools receive it and who has access."
+        "title": "3 fixes for Monday",
+        "description": "Concrete changes you can make without buying anything."
       }
     ],
-    "process": "You leave with 3 fixes for Monday, even if you never buy anything.",
-    "eligibility": "For private clinics in Quebec. A short form confirms it's relevant for you.",
-    "fineprint": "The Review is yours. No patient information is needed."
+    "process": "You pick a time, we look at your numbers together and you keep the page. If your phone keeps a call log, have it handy.",
+    "eligibility": "For private clinics in Quebec, solo or up to about twenty people: physio and rehab, dental, veterinary, osteopathy, chiropractic, massage therapy, psychology and aesthetics.",
+    "fineprint": "No patient information is needed."
   },
   "whyWorkWithMe": {
-    "title": "A local developer. Not an agency.",
-    "description": "Developer and systems architect, bilingual. I work with what your clinic already uses, and you always talk to the same person.",
+    "title": "A person, not a platform",
+    "description": "My name is Nikola Popovic. I'm a bilingual developer and systems architect in Quebec, and I work for myself. I've been automating businesses for more than 5 years and have helped more than 20. My offer for clinics is new, and you talk to me from start to finish.",
     "stats": {
       "years": {
         "value": "5+",
@@ -155,64 +153,64 @@
         "label": "Companies I've worked with"
       },
       "timeSaved": {
-        "value": "0",
-        "label": "Access to your practice software"
+        "value": "1",
+        "label": "Person you talk to"
       }
     }
   },
   "cta": {
-    "title": "Start by seeing what it costs you.",
-    "description": "25 minutes, free, no pitch. Your Front Desk Review and 3 fixes for Monday, whether we work together or not."
+    "title": "What if the phone interrupted your days less?",
+    "description": "In 25 minutes on video, we start from your numbers. You get one page and 3 fixes for Monday, whether you buy anything or not."
   },
   "privacy": {
-    "eyebrow": "Your data",
-    "title": "I won't tell you you're compliant.",
-    "subtitle": "I show you where your data goes and give you the facts for your privacy impact assessment.",
+    "eyebrow": "Your patients and your tools",
+    "title": "Your clinic stays in control",
+    "subtitle": "Before you say yes, you can know exactly what I touch.",
     "doTitle": "What I do",
     "do": [
-      "The text contains no health information.",
-      "A person on your team always makes the callback.",
-      "I work without access to your practice software.",
-      "Accounts are in your clinic's name, with a written exit plan."
+      "I turn features on with you, in your account.",
+      "I set up accounts in your clinic's name, with a written exit plan.",
+      "I use the same text every time, with no health information.",
+      "I check what your software and phone line allow before proposing anything."
     ],
     "dontTitle": "What I don't do",
     "dont": [
-      "I'm not a lawyer and I don't give compliance opinions.",
-      "I don't replace your front desk with a robot.",
-      "I don't touch your clinical records.",
-      "I don't promise numbers your logs don't show."
+      "I don't put an AI receptionist on your line.",
+      "I don't make you switch software.",
+      "I don't touch clinical records.",
+      "I don't give legal or compliance advice, including on Quebec's Law 25."
     ]
   },
   "faq": {
-    "title": "Frequently asked questions",
+    "title": "Questions you're probably asking",
     "items": [
       {
-        "question": "Is a robot answering the phone?",
-        "answer": "No. Your team answers and calls back. The system only handles the calls that slip through."
+        "question": "Everything is already turned on here. What's left?",
+        "answer": "There may still be automating your waitlist, the phone menu, the voicemail message and the missed call follow-up. If none of that is useful, there's nothing to buy, and you still keep the fixes from the Review."
       },
       {
-        "question": "I'm already on Jane or GOrendezvous.",
-        "answer": "Great, we start there. I look at what your plan includes and what's still turned off. I don't replace your software."
+        "question": "I use Jane, GOrendezvous or other software. Does this work?",
+        "answer": "You keep your software. Jane and GOrendezvous already offer online booking, a waitlist and appointment reminders, and we check what your plan includes. With other software, for example in dental or veterinary, I check what it allows first."
       },
       {
-        "question": "I use different software.",
-        "answer": "The Review still works. For the next steps, I check what your software allows first and tell you honestly."
+        "question": "Will a robot talk to my patients?",
+        "answer": "No. You or your team answer and return the calls. With the missed call follow-up, the person only gets a text, always the same one."
       },
       {
-        "question": "Will it work with our phone system?",
-        "answer": "It depends on your provider and system. I check before I propose the pilot."
+        "question": "Will it work with my phone?",
+        "answer": "For the missed call follow-up, your line or VoIP system needs to be able to forward calls, and you need an online booking link. The text goes to people calling from a mobile, and the pilot doesn't touch your voicemail."
       },
       {
-        "question": "Will my team resist?",
-        "answer": "The front desk is involved from the Review on. Nothing changes in their work until we've looked at it with them."
+        "question": "What about emergencies?",
+        "answer": "The text doesn't replace emergency instructions. When I write your voicemail message during the Setup, it clearly says what to do and where to go in an emergency, following your instructions."
       },
       {
-        "question": "What if I want to stop?",
-        "answer": "You can cancel the pilot anytime. Accounts are in your name and the exit plan is written."
+        "question": "My schedule is already full. Is this useful for me?",
+        "answer": "It can be, because the goal is to spare your time and your team's. A patient who books online doesn't need a callback to find a spot. I don't promise any number your clinic's records don't show."
       },
       {
-        "question": "Are you a lawyer?",
-        "answer": "No. I document the facts. Your privacy officer or legal advisor decides."
+        "question": "What does it cost, and can I stop?",
+        "answer": "The Review is free. The Setup is a one-time fixed price. The price isn't posted here, and you can ask me for it at the Review. You can cancel the pilot anytime, accounts are in your clinic's name and the exit plan is written."
       }
     ]
   }

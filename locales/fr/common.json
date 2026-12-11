@@ -31,6 +31,12 @@
       "cookies": "Paramètres des cookies"
     }
   },
+  "previousReview": "Avis précédent",
+  "nextReview": "Avis suivant",
+  "translatedReview": "Traduit",
+  "googleReview": "Avis Google",
+  "googleRating_one": "{{count}} avis Google",
+  "googleRating_other": "{{count}} avis Google",
   "testimonialsModal": {
     "title": "Témoignages Clients"
   },
